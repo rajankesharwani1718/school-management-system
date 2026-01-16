@@ -1,0 +1,9 @@
+server:
+  port: 8085
+spring:
+  application:
+    name: exam-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/exam_db
+    username: school_admin
+    password: school_pass

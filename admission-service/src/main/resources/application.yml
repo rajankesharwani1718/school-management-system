@@ -1,0 +1,12 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: admission-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/admission_db
+    username: school_admin
+    password: school_pass
+  kafka:
+    bootstrap-servers: localhost:9092

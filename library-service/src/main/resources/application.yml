@@ -1,0 +1,9 @@
+server:
+  port: 8086
+spring:
+  application:
+    name: library-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/library_db
+    username: school_admin
+    password: school_pass

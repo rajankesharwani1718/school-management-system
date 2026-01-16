@@ -1,0 +1,9 @@
+server:
+  port: 8089
+spring:
+  application:
+    name: attendance-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/attendance_db
+    username: school_admin
+    password: school_pass
